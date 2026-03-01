@@ -1,0 +1,3 @@
+﻿  Source.cpp
+E:\VisualProgect\MemmoryString\MemmoryString\Source.cpp(63,35): warning C4244: =: преобразование "std::streamsize" в "int", возможна потеря данных
+  MemmoryString.vcxproj -> E:\VisualProgect\MemmoryString\x64\Debug\MemmoryString.exe
